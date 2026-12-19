@@ -1,0 +1,7 @@
+services:
+  cctv-object-detection:
+    build: .
+    container_name: cctv-object-detection
+    ports:
+      - "8502:8502"
+    restart: unless-stopped
