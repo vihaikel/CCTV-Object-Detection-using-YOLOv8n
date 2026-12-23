@@ -2,7 +2,11 @@
 
 Aplikasi web untuk mendeteksi dan menghitung kendaraan serta orang dari rekaman CCTV, memakai **YOLOv8n** yang diekspor ke **ONNX** agar ringan dijalankan di CPU (tanpa GPU).
 
-![Demo](Demo/videoframe_129225.png)
+## Tampilan UI
+
+![Tampilan aplikasi: sidebar pengaturan, metrik jumlah objek, dan gambar CCTV dengan kotak deteksi](Demo/ui-screenshot.png)
+
+Contoh hasil mode **Upload Gambar CCTV** dengan pengaturan bawaan. Sumber gambarnya: [Demo/videoframe_129225.png](Demo/videoframe_129225.png).
 
 ## Fitur
 
